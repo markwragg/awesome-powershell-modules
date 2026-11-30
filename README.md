@@ -132,6 +132,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [PSPreworkout](https://github.com/samerde/PSPreWorkout#readme) - Collection of tools for warming up and customizing a PowerShell session.
 - [PSReadLine](https://github.com/PowerShell/PSReadLine#readme) - Provides syntax highlighting, history search, and improved command-line editing.
 - [PSScriptTools](https://github.com/jdhitsolutions/PSScriptTools#readme) - Provides utility functions for benchmarking code, visualizing process trees, and querying CIM/WMI classes, among other everyday scripting and console tasks.
+- [PSTask](https://github.com/stjiub/pstask#readme) - Runs script blocks as named tasks with a live console spinner, nested task display, and automatic logging.
 - [PSTui](https://github.com/tui-cs/PSTui#readme) - Adds console-based grid view and list selection cmdlets such as `Out-ConsoleGridView`.
 - [PSUtil](https://github.com/PowershellFrameworkCollective/PSUtil#readme) - Provides short aliases, keybindings, and pipeline helper functions that cut down typing in everyday console use.
 - [PSZoxide](https://github.com/InfiniteRoomLabs/PSZoxide#readme) - Pure PowerShell clone of zoxide that learns your most-used directories and provides `z` and `zi` navigation without the zoxide binary.
@@ -200,11 +201,13 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [Subnet](https://github.com/markwragg/PowerShell-Subnet#readme) - Performs subnet calculations such as CIDR conversion, host ranges, and address overlap checks.
 - [SwisPowerShell](https://github.com/solarwinds/OrionSDK#readme) - Manages SolarWinds Orion Platform nodes, alerts, and custom properties via the Orion SDK.
 - [Transferetto](https://github.com/EvotecIT/Transferetto#readme) - Transfers files and objects across FTP, SFTP, SCP, S3-compatible storage, and Azure Blob Storage through a unified interface.
+- [WinCLAT](https://github.com/richardhicks/WinCLAT#readme) - Manages and reports on Windows 11 CLAT (464XLAT IPv6 translation) clients, locally or remotely across many computers.
 
 ## Web Servers & APIs
 
 - [Pode](https://github.com/Badgerati/Pode/tree/master#readme) - Cross-platform framework for building web servers, REST APIs, and SMTP/TCP servers.
 - [Pode.Web](https://github.com/Badgerati/Pode.Web/tree/master#readme) - Web template framework for building front-ends on top of Pode.
+- [PSLite](https://github.com/suhailasrulsani-git/pslite#readme) - Single-file web API server for Windows PowerShell 5.1 built on HttpListener, with routes, JSON, optional API key, and a built-in docs page.
 
 ## AI & LLM Tools
 
@@ -271,6 +274,8 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [PSLedger](https://github.com/hansEricG/PSLedger#readme) - Command-line double-entry bookkeeping system backed by plain text files.
 - [PSTimers](https://github.com/jdhitsolutions/pstimers#readme) - Provides timer, countdown, and stopwatch functions for PowerShell scripts and console use.
 - [PSWorkItem](https://github.com/jdhitsolutions/PSWorkItem#readme) - Manages personal tasks and to-do items backed by a local SQLite database.
+- [trash](https://github.com/aisk/trash.ps1#readme) - Moves files to the Windows Recycle Bin and lists, restores, purges, or empties its contents.
+- [ZoomMeetingIntro](https://github.com/steviecoaster/ZoomMeetingIntro#readme) - Adds an intro and meeting date to Zoom recordings using ffmpeg.
 
 ## Learning
 
