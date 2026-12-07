@@ -42,6 +42,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [Microsoft.WinGet.Client](https://www.powershellgallery.com/packages/Microsoft.WinGet.Client) - Official module for finding, installing, updating, and managing packages through the Windows Package Manager (winget).
 - [ModuleFast](https://github.com/JustinGrote/ModuleFast#readme) - Rapid, parallelized module installer for PowerShell. Prioritises speed of installation, at the expense of backwards compatibility.
 - [PSDepend](https://github.com/PowerShellOrg/PSDepend#readme) - Declarative dependency handler for PowerShell projects, similar to Python's `pip install -r requirements.txt`.
+- [WinGetExportToDsc](https://github.com/mimachniak/WinGetExportToDscv3#readme) - Converts WinGet JSON exports to DSC v3 or WinGet DSC YAML configurations.
 
 ## Testing & Code Quality
 
@@ -91,6 +92,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 ## Secrets & Security
 
 - [ADSec](https://github.com/PSSecTools/ADSec#readme) - Manages Active Directory delegation and privilege revocation, and monitors AD objects for security-relevant configuration changes.
+- [AuthScope](https://github.com/marcosblg/authscope#readme) - Audits NTLM usage and Kerberos RC4 failures across Active Directory domain controllers, read-only, with a single-file HTML report.
 - [AzureADAssessment](https://github.com/AzureAD/AzureADAssessment#readme) - Assesses the configuration and security posture of an Azure AD tenant.
 - [Deetz](https://github.com/pspete/Deetz#readme) - Enumerates Tier Zero accounts and groups in Active Directory, by group membership and ACL analysis, to check privileged access management coverage.
 - [EDCA](https://github.com/michelderooij/EDCA#readme) - Assesses Exchange Server deployment configuration and compliance.
@@ -158,6 +160,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [AzCostTools](https://github.com/markwragg/PowerShell-AzCostTools#readme) - Provides cmdlets for analyzing and reporting on Azure cost data.
 - [azswap](https://github.com/JoePittsy/azswap#readme) - Isolates Azure CLI profiles per tenant identity, so each shell keeps its own subscription context instead of sharing one globally.
 - [Azure.Admin.Console](https://github.com/ChendrayanV/Azure.Admin.Console#readme) - Assesses and reports on Azure, Microsoft 365 and Azure DevOps over plain REST, without the Az or Microsoft.Graph modules.
+- [AzureCAF](https://github.com/markwragg/PowerShell-AzureCAF#readme) - Generates Azure resource names following the Cloud Adoption Framework naming recommendations.
 - [AzViz](https://github.com/PrateekKumarSingh/AzViz#readme) - Generates visual topology diagrams of Azure resource groups.
 - [Bicep](https://github.com/PSBicep/PSBicep#readme) - Compiles, decompiles, and manages Bicep Azure infrastructure-as-code files.
 - [Corsinvest.ProxmoxVE.Api](https://github.com/Corsinvest/cv4pve-api-powershell#readme) - Manages Proxmox VE virtualization hosts, VMs, and containers via the Proxmox REST API.
@@ -181,6 +184,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [CleanupMonster](https://github.com/EvotecIT/CleanupMonster#readme) - Finds and remediates stale Active Directory objects such as inactive computers, users, and service accounts.
 - [DSInternals](https://github.com/michaelgrafnetter/DSInternals#readme) - Audits password hashes, manipulates offline ntds.dit files, and recovers domain controllers from IFM backups.
 - [Evergreen](https://github.com/EUCPilots/evergreen-module#readme) - Returns the latest version numbers and download URLs for common third-party applications.
+- [Export-IntuneApps](https://github.com/ThomasHoins/Export-IntuneApps#readme) - Exports Microsoft Intune application inventory, assignments, and Win32 app relationships to CSV.
 - [FindOpenFile](https://github.com/ironmansoftware/findopenfiles#readme) - Finds processes that are holding files open.
 - [GPOTools](https://github.com/FriedrichWeinmann/GPOTools/tree/master#readme) - Migrates Group Policy Objects between domains, preserving WMI filters, links, and permissions that built-in backup/restore tools drop.
 - [GPOZaurr](https://github.com/EvotecIT/GPOZaurr#readme) - GPO Policy Eater finds and fixes common Group Policy misconfigurations.
@@ -224,6 +228,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [CurrencyConverter](https://github.com/markwragg/PowerShell-CurrencyConverter#readme) - Converts and reports on currency exchange rates.
 - [JiraPS](https://github.com/AtlassianPS/JiraPS#readme) - Manages Jira issues, projects, and workflows via the Jira REST API.
 - [Mailozaurr](https://github.com/EvotecIT/Mailozaurr#readme) - Sends and receives email over SMTP, IMAP, and POP3.
+- [OnetimeSecretV2](https://gitlab.com/onetimesecret/onetimesecret-powershell) - Creates, shares, reveals, and burns self-destructing secrets through the Onetime Secret API v2.
 - [PoshBot](https://github.com/poshbotio/PoshBot#readme) - ChatOps bot framework for building chat bots in Slack, Microsoft Teams, and Discord.
 - [PowerTrello](https://github.com/adbertram/PowerTrello#readme) - Manages Trello boards, lists, and cards via the Trello API.
 - [PSLinear](https://github.com/stian3555/PSLinear#readme) - Unofficial client for the Linear GraphQL API covering issues, projects, initiatives, documents, and cycles, with browser OAuth sign-in and automatic paging.
