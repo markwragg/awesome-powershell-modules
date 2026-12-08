@@ -59,6 +59,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [Catesta](https://github.com/techthoughts2/Catesta#readme) - Scaffolds PowerShell module projects with CI/CD pipelines for multiple platforms.
 - [InvokeBuild](https://github.com/nightroman/Invoke-Build#readme) - Build and test automation tool with a task-based scripting model.
 - [ModuleBuilder](https://github.com/PoshCode/ModuleBuilder#readme) - Compiles multiple source files into a single PowerShell module for distribution.
+- [NovaModuleTools](https://github.com/stiwicourage/NovaModuleTools#readme) - Scaffolds, builds, tests, versions, and publishes PowerShell modules using a shared project configuration.
 - [Plaster](https://github.com/PowerShellOrg/Plaster#readme) - Scaffolds new PowerShell modules, scripts, and files from templates.
 - [PowerShellBuild](https://github.com/psake/PowerShellBuild#readme) - Common build, test, and packaging tasks for PowerShell module projects.
 - [psake](https://github.com/psake/psake#readme) - Build automation tool for defining and running build tasks in PowerShell.
@@ -312,3 +313,4 @@ If you are the maintainer of a module on this list, and would like to showcase y
 ```markdown
 [![Mentioned in Awesome PowerShell Modules](https://awesome.re/mentioned-badge.svg)](https://github.com/markwragg/awesome-powershell-modules#readme)
 ```
+
