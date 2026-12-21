@@ -41,6 +41,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [Microsoft.PowerShell.PSResourceGet](https://github.com/PowerShell/PSResourceGet#readme) - Next-generation package manager for PowerShell modules, scripts, and DSC resources.
 - [Microsoft.WinGet.Client](https://www.powershellgallery.com/packages/Microsoft.WinGet.Client) - Official module for finding, installing, updating, and managing packages through the Windows Package Manager (winget).
 - [ModuleFast](https://github.com/JustinGrote/ModuleFast#readme) - Rapid, parallelized module installer for PowerShell. Prioritises speed of installation, at the expense of backwards compatibility.
+- [ModuleManager](https://github.com/markwragg/PowerShell-ModuleManager#readme) - Lists installed module versions and locations, checks for updates in parallel, and updates, uninstalls, or cleans up modules in a dependency-aware way from the command line or a terminal UI.
 - [PSDepend](https://github.com/PowerShellOrg/PSDepend#readme) - Declarative dependency handler for PowerShell projects, similar to Python's `pip install -r requirements.txt`.
 - [WinGetExportToDsc](https://github.com/mimachniak/WinGetExportToDscv3#readme) - Converts WinGet JSON exports to DSC v3 or WinGet DSC YAML configurations.
 
@@ -135,6 +136,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh#readme) - Installs and manages the oh-my-posh cross-shell prompt theme engine, which renders prompts using its own compiled binary rather than PowerShell code.
 - [posh-git](https://github.com/dahlbyk/posh-git#readme) - Integrates Git status and tab completion into the PowerShell prompt.
 - [PowerShellRun](https://github.com/mdgrs-mei/PowerShellRun#readme) - Terminal-based launcher and fuzzy finder for PowerShell.
+- [PSforMuscleMemory](https://github.com/shanselman/PSforMuscleMemory#readme) - Translates familiar cmd.exe commands into PowerShell equivalents through an opt-in PSReadLine Enter handler, with preview-only removal, copy, and move translations.
 - [PSFzf](https://github.com/kelleyma49/PSFzf#readme) - Integrates the [fzf](https://github.com/junegunn/fzf) fuzzy finder with command history and tab completion.
 - [PSPreworkout](https://github.com/samerde/PSPreWorkout#readme) - Collection of tools for warming up and customizing a PowerShell session.
 - [PSReadLine](https://github.com/PowerShell/PSReadLine#readme) - Provides syntax highlighting, history search, and improved command-line editing.
@@ -239,6 +241,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [OnetimeSecretV2](https://gitlab.com/onetimesecret/onetimesecret-powershell) - Creates, shares, reveals, and burns self-destructing secrets through the Onetime Secret API v2.
 - [PoshBot](https://github.com/poshbotio/PoshBot#readme) - ChatOps bot framework for building chat bots in Slack, Microsoft Teams, and Discord.
 - [PowerTrello](https://github.com/adbertram/PowerTrello#readme) - Manages Trello boards, lists, and cards via the Trello API.
+- [psfdx](https://github.com/tonygward/psfdx#readme) - Wraps the Salesforce CLI (sf) in PowerShell commands that return objects, covering orgs, users, data, metadata, logs, scratch orgs, packages, and tests.
 - [PSLinear](https://github.com/stian3555/PSLinear#readme) - Unofficial client for the Linear GraphQL API covering issues, projects, initiatives, documents, and cycles, with browser OAuth sign-in and automatic paging.
 - [PSPushover](https://github.com/joshooaj/PSPushover#readme) - Sends push notifications through the [Pushover](https://pushover.net/) service.
 - [PSTeams](https://github.com/EvotecIT/PSTeams#readme) - Sends formatted adaptive card messages to Microsoft Teams channels.
