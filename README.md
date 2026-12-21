@@ -133,7 +133,6 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 
 ## Shell Experience
 
-- [gwt](https://github.com/doggy8088/git-worktree-tui#readme) - Provides an interactive Git worktree switcher for PowerShell 7 with arrow-key, number, and fuzzy-search selection that changes into the chosen worktree.
 - [oh-my-posh](https://github.com/JanDeDobbeleer/oh-my-posh#readme) - Installs and manages the oh-my-posh cross-shell prompt theme engine, which renders prompts using its own compiled binary rather than PowerShell code.
 - [posh-git](https://github.com/dahlbyk/posh-git#readme) - Integrates Git status and tab completion into the PowerShell prompt.
 - [PowerShellRun](https://github.com/mdgrs-mei/PowerShellRun#readme) - Terminal-based launcher and fuzzy finder for PowerShell.
