@@ -82,6 +82,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [Graphical](https://github.com/PrateekKumarSingh/graphical#readme) - Plots scatter, bar, and line graphs directly in the console.
 - [Irregular](https://github.com/StartAutomating/Irregular#readme) - Provides a library of named, documented regular expression patterns, and helpers for building your own.
 - [PoshColor](https://github.com/JustABearOz/PoshColor#readme) - Colorizes the output of common commands with support for custom themes.
+- [PSDates](https://github.com/mdowst/PSDates#readme) - Converts, formats, and calculates dates and times, including time zones, Unix and WMI time, cron schedules, and Patch Tuesday.
 - [PsdUtil](https://github.com/nikita-edel/PsdUtil#readme) - Reads, writes, merges, and validates PowerShell data files (.psd1) with references, includes, conditions, and schemas, without running code from the file.
 - [psedit](https://github.com/ironmansoftware/psedit#readme) - Terminal-based text editor for PowerShell, including syntax highlighting for PowerShell, JSON, YAML, XML and Markdown.
 - [PSGalleryExplorer](https://github.com/techthoughts2/PSGalleryExplorer#readme) - Searches, explores, and discovers modules on the PowerShell Gallery.
