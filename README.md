@@ -307,6 +307,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [PSPodcast](https://github.com/jdhitsolutions/PSPodcast#readme) - Gets and displays episode information for The PowerShell Podcast.
 - [pwshPlaces](https://github.com/techthoughts2/PwshPlaces#readme) - Searches for places and points of interest around the globe.
 - [Turtle](https://github.com/PoshWeb/Turtle#readme) - Draws turtle graphics, fractals, and patterns as SVG images.
+- [Wave](https://github.com/PoshWeb/Wave#readme) - Generates, manipulates, and plays music and sound as WAV audio.
 - [XKCD](https://github.com/markwragg/Powershell-XKCD#readme) - Fetches, searches, and displays comics from the XKCD webcomic.
 
 ## Contributing
