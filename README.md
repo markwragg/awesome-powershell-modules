@@ -70,6 +70,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 
 ## Documentation
 
+- [AsBuiltReport.Core](https://github.com/AsBuiltReport/AsBuiltReport.Core#readme) - Provides the core framework for generating as-built documentation of IT infrastructure in Word, HTML, and text formats, using separate per-product report modules.
 - [KeepAChangelog](https://github.com/stiwicourage/KeepAChangelog#readme) - Creates, validates, and releases changelogs following the Keep a Changelog format.
 - [platyPS](https://github.com/PowerShell/platyPS#readme) - Generates external help files and Markdown documentation from comment-based help.
 - [PSDocs.Azure](https://github.com/Azure/PSDocs.Azure#readme) - Generates documentation from Azure infrastructure as code (IaC) artifacts.
