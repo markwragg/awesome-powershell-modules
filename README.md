@@ -104,7 +104,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [AzureADAssessment](https://github.com/AzureAD/AzureADAssessment#readme) - Assesses the configuration and security posture of an Azure AD tenant.
 - [Deetz](https://github.com/pspete/Deetz#readme) - Enumerates Tier Zero accounts and groups in Active Directory, by group membership and ACL analysis, to check privileged access management coverage.
 - [EDCA](https://github.com/michelderooij/EDCA#readme) - Assesses Exchange Server deployment configuration and compliance.
-- [EntraAccessAudit](https://github.com/riffmillar-itadmin/entra-access-audit#readme) - Read-only audit of Microsoft Entra ID tenant access covering privileged roles, stale and guest accounts, MFA coverage, app credentials, and Conditional Access gaps, with HTML, CSV, and JSON reports.
+- [EntraAccessAudit](https://github.com/riffmillar-itadmin/entra-access-audit#readme) - Audits access to a Microsoft Entra ID tenant, read-only, covering privileged roles, stale accounts, MFA, app credentials, and Conditional Access gaps.
 - [ESCalator](https://github.com/jakehildreth/ESCalator#readme) - Identifies and abuses AD CS ESC issue combinations that may not be readily obvious.
 - [HAWK](https://github.com/T0pCyber/hawk#readme) - Gathers forensic data for investigating Microsoft 365 account compromises.
 - [JEAnalyzer](https://github.com/PSSecTools/JEAnalyzer#readme) - Converts scripts and script blocks into Just Enough Administration role capability files.
@@ -132,7 +132,6 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [PSEtw](https://github.com/jborean93/PSEtw#readme) - Consumes and processes Event Tracing for Windows (ETW) events.
 - [PSEventViewer](https://github.com/EvotecIT/EventViewerX#readme) - Queries, monitors, and reports on Windows Event Log data for security and Active Directory investigations.
 - [PSFramework](https://github.com/PowershellFrameworkCollective/PSFramework/tree/master#readme) - Configuration, logging, and runtime framework for building robust PowerShell tooling.
-- [PSLogAnalyticsReader](https://github.com/mgajda83/PSLogAnalyticsReader#readme) - Runs queries against an Azure Log Analytics workspace and returns the results as PowerShell objects.
 - [PSProfiler](https://github.com/IISResetMe/PSProfiler#readme) - Measures the execution time of individual statements within a script.
 - [RemoteWrench](https://github.com/jborean93/PowerShell-RemoteWrench#readme) - Parses and displays PowerShell Remoting Protocol (PSRP) packets from session logs as timelines or grouped detail.
 
@@ -175,7 +174,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [AzureCAF](https://github.com/markwragg/PowerShell-AzureCAF#readme) - Generates Azure resource names following the Cloud Adoption Framework naming recommendations.
 - [AzViz](https://github.com/PrateekKumarSingh/AzViz#readme) - Generates visual topology diagrams of Azure resource groups.
 - [Bicep](https://github.com/PSBicep/PSBicep#readme) - Compiles, decompiles, and manages Bicep Azure infrastructure-as-code files.
-- [Bylaw](https://github.com/markwragg/PowerShell-Bylaw#readme) - Pester-style DSL that compiles desired-state policy descriptions to Azure Policy definition JSON, compatible with EPAC.
+- [Bylaw](https://github.com/markwragg/PowerShell-Bylaw#readme) - Compiles a Pester-style DSL to Azure Policy definition JSON, compatible with Enterprise Policy as Code (EPAC).
 - [Corsinvest.ProxmoxVE.Api](https://github.com/Corsinvest/cv4pve-api-powershell#readme) - Manages Proxmox VE virtualization hosts, VMs, and containers via the Proxmox REST API.
 - [MIAU](https://github.com/HCRitter/MIAU#readme) - Inventories Azure Managed Identities and manages their Microsoft Graph permissions and Azure RBAC role assignments.
 - [Microsoft.Entra](https://github.com/microsoftgraph/entra-powershell#readme) - Official module for managing Microsoft Entra ID resources such as users, groups, and applications.
@@ -207,6 +206,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [PSOpenAD](https://github.com/jborean93/PSOpenAD#readme) - Cross-platform alternative to the Microsoft Active Directory module.
 - [PSPKI](https://github.com/Crypt32/PSPKI#readme) - Manages Active Directory Certificate Services and X.509 certificates.
 - [PSWindowsUpdate](https://github.com/mgajda83/PSWindowsUpdate#readme) - Manages and installs Windows Update packages from the command line.
+- [PSZebraSGD](https://github.com/MadCrabCyder/PSZebraSGD#readme) - Queries and configures Zebra printers using SGD (Set-Get-Do) commands over TCP port 9100.
 - [TheCleaners](https://github.com/SamErde/TheCleaners#readme) - Removes Windows temporary files and discovers stale user profiles and IIS/Exchange logs for cleanup.
 - [WindowsAccessControl](https://github.com/raandree/WindowsAccessControl#readme) - Manages owner, DACL, SACL, inheritance, and effective access across NTFS files, registry keys, services, SMB shares, and Active Directory objects.
 
@@ -218,7 +218,6 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [GSAClientDiagnosticsToolkit](https://github.com/michaelmsonne/GSAClientDiagnosticsToolkit#readme) - Diagnoses the Microsoft Entra Global Secure Access Windows client, checking services, forwarding profile, DNS, TLS connectivity, proxy, and device and certificate status.
 - [Posh-SSH](https://github.com/darkoperator/Posh-SSH#readme) - Creates SSH and SCP sessions to run commands and transfer files on remote hosts.
 - [PSDiscoveryProtocol](https://github.com/lahell/PSDiscoveryProtocol#readme) - Captures and parses CDP and LLDP packets to discover neighbouring network devices.
-- [PSZebraSGD](https://github.com/MadCrabCyder/PSZebraSGD#readme) - Queries and configures Zebra printers using SGD (Set-Get-Do) commands over TCP port 9100.
 - [Subnet](https://github.com/markwragg/PowerShell-Subnet#readme) - Performs subnet calculations such as CIDR conversion, host ranges, and address overlap checks.
 - [SwisPowerShell](https://github.com/solarwinds/OrionSDK#readme) - Manages SolarWinds Orion Platform nodes, alerts, and custom properties via the Orion SDK.
 - [Transferetto](https://github.com/EvotecIT/Transferetto#readme) - Transfers files and objects across FTP, SFTP, SCP, S3-compatible storage, and Azure Blob Storage through a unified interface.
