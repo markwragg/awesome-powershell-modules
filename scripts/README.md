@@ -77,7 +77,7 @@ Downloads each candidate module from a `Find-NewGalleryModules` JSON export with
 
 ## Add-ReviewedModules
 
-Validates the AI review's JSON output and applies it to README.md: only real candidates can be added (name and URL come from the candidates file), the category must be an existing one, descriptions must be plain single-line text, and anything unscanned or failing security review is blocked. Writes a markdown report used as the PR body. Used by the New Modules Check workflow's write job.
+Validates the AI review's JSON output and applies it to README.md: only real candidates can be added (name and URL come from the candidates file), the category must be an existing one, descriptions must be plain single-line text, and anything unscanned, failing security review, or whose project URL returns 404 or 410 is blocked. A project URL that can't be checked conclusively is flagged for maintainer attention instead. Writes a markdown report used as the PR body. Used by the New Modules Check workflow's write job.
 
 ```powershell
 .\Add-ReviewedModules.ps1 -CandidatesPath candidates.json -AnalysisPath analysis.json -ReviewPath review.json -BodyPath report.md
