@@ -4,6 +4,8 @@
 .DESCRIPTION
     For every module in the candidates file this:
 
+    - Requests the project URL and records whether it exists. Done here, not in the PR step, so that the job with write
+      access never contacts author-supplied URLs.
     - Saves the latest published package with Save-PSResource (download and extract only - nothing is imported or run).
     - Reads the module manifest with Import-PowerShellDataFile (restricted language, no code execution) and flags
       manifest settings that run code or load binaries at import time.
@@ -68,6 +70,24 @@ $patterns = [ordered]@{
 $binaryExtensions = '.dll', '.exe', '.so', '.dylib', '.msi', '.sys', '.bin'
 $scriptExtensions = '.ps1', '.psm1', '.psd1', '.ps1xml', '.cs'
 
+function Test-ProjectUrl {
+    # Requests the URL and returns Missing (404/410), Unverified (any other failure) or OK.
+    # Only the status is used: the URL is untrusted, so nothing from the response is kept.
+    param([string]$Url)
+    if ($Url -notmatch '^https://') { return [PSCustomObject]@{ Status = 'Unverified'; Detail = 'not an https URL' } }
+    try {
+        $null = Invoke-WebRequest -Uri $Url -Method Head -TimeoutSec 30 -UserAgent 'awesome-powershell-modules-url-check' -ErrorAction Stop
+        [PSCustomObject]@{ Status = 'OK'; Detail = '' }
+    }
+    catch {
+        $code = [int]$_.Exception.Response.StatusCode
+        [PSCustomObject]@{
+            Status = if ($code -in 404, 410) { 'Missing' } else { 'Unverified' }
+            Detail = if ($code) { "HTTP $code" } else { 'no response' }
+        }
+    }
+}
+
 New-Item -ItemType Directory -Path $DownloadPath -Force | Out-Null
 $candidates = @(Get-Content -Path $CandidatesPath -Raw | ConvertFrom-Json)
 
@@ -75,6 +95,8 @@ $results = foreach ($candidate in $candidates) {
     $name = $candidate.Name
     $result = [ordered]@{
         Name               = $name
+        UrlStatus          = $null
+        UrlDetail          = $null
         Downloaded         = $false
         Version            = $null
         SourcePath         = $null
@@ -95,6 +117,10 @@ $results = foreach ($candidate in $candidates) {
         [PSCustomObject]$result
         continue
     }
+
+    $urlCheck = Test-ProjectUrl $candidate.ProjectUrl
+    $result.UrlStatus = $urlCheck.Status
+    $result.UrlDetail = $urlCheck.Detail
 
     try {
         Save-PSResource -Name $name -Repository PSGallery -Path $DownloadPath -TrustRepository -SkipDependencyCheck -Quiet

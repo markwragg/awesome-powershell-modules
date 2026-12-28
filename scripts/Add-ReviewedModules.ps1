@@ -11,9 +11,9 @@
     - The description must be a short, single line of plain text (no links, HTML, mentions or URLs).
     - A module whose package could not be downloaded and scanned, or whose security outcome is Fail or NotReviewed,
       is never added, whatever the review's decision says.
-    - A module whose project URL returns 404 or 410 (e.g. a deleted or private repo) is never added. If the URL can't be
-      checked conclusively (timeout, rate limit, server error), the module is still added but listed under "Needs
-      maintainer attention".
+    - A module whose project URL the scan found to be missing (404 or 410, e.g. a deleted or private repo) is never
+      added. If the scan couldn't check the URL conclusively, the module is still added but listed under "Needs
+      maintainer attention". This script makes no web requests itself.
     - Any included module with high-risk static scan hits is listed under "Needs maintainer attention" regardless of
       the review's own security outcome, so the non-AI evidence always reaches a human.
     - Free text from the review is flattened to one line, length-capped, and has @mentions and HTML neutralised before
@@ -114,23 +114,6 @@ function Get-ReadmeUrl {
     $Url
 }
 
-function Test-ProjectUrl {
-    # Requests the URL and returns Missing (404/410), Unverified (any other failure) or OK.
-    # Only the status is used: the URL is untrusted, so nothing from the response is kept.
-    param([string]$Url)
-    try {
-        $null = Invoke-WebRequest -Uri $Url -Method Head -TimeoutSec 30 -UserAgent 'awesome-powershell-modules-url-check' -ErrorAction Stop
-        [PSCustomObject]@{ Status = 'OK'; Detail = '' }
-    }
-    catch {
-        $code = [int]$_.Exception.Response.StatusCode
-        [PSCustomObject]@{
-            Status = if ($code -in 404, 410) { 'Missing' } else { 'Unverified' }
-            Detail = if ($code) { "HTTP $code" } else { 'no response' }
-        }
-    }
-}
-
 $candidates = @(Get-Content -Path $CandidatesPath -Raw | ConvertFrom-Json)
 
 # Names are written into README.md and the PR body, so re-check them here rather than relying on the scan job.
@@ -175,7 +158,6 @@ foreach ($candidate in $candidates) {
     }
 
     $rejection = $null
-    $urlCheck = $null
     if (-not $item) { $rejection = 'not reviewed' }
     elseif ($item.decision -ne 'include') { $rejection = $null }
     elseif ($item.securityOutcome -notin 'Pass', 'Concerns') { $rejection = "security outcome is $($item.securityOutcome)" }
@@ -184,7 +166,7 @@ foreach ($candidate in $candidates) {
     elseif ($existingNames | Where-Object { $comparer.Equals($_, $name) }) { $rejection = 'already in README.md' }
     elseif ($reason = Test-ReadmeDescription $item.description) { $rejection = $reason }
     elseif (-not ($url = Get-ReadmeUrl $candidate.ProjectUrl)) { $rejection = 'project URL is not a plain https URL' }
-    elseif (($urlCheck = Test-ProjectUrl $url).Status -eq 'Missing') { $rejection = "project URL returned $($urlCheck.Detail)" }
+    elseif ($scan.UrlStatus -eq 'Missing') { $rejection = "project URL returned $(ConvertTo-SafeText $scan.UrlDetail 60)" }
 
     if (-not $item -or $item.decision -ne 'include' -or $rejection) {
         if ($rejection -and $item -and $item.decision -eq 'include') {
@@ -222,7 +204,10 @@ foreach ($candidate in $candidates) {
 
     $risks = @(Get-HighRiskReasons $scan)
     if ($item.securityOutcome -eq 'Concerns') { $risks = @("review raised concerns: $(ConvertTo-SafeText $item.securityEvidence)") + $risks }
-    if ($urlCheck.Status -eq 'Unverified') { $risks += "project URL could not be verified ($($urlCheck.Detail))" }
+    if ($scan.UrlStatus -ne 'OK') {
+        $urlDetail = if ($scan.UrlDetail) { ConvertTo-SafeText $scan.UrlDetail 60 } else { 'not checked' }
+        $risks += "project URL could not be verified ($urlDetail)"
+    }
     if ($risks) { $attention.Add("- **$name** - $($risks -join '; ')") }
 }
 
