@@ -11,6 +11,9 @@
     - The description must be a short, single line of plain text (no links, HTML, mentions or URLs).
     - A module whose package could not be downloaded and scanned, or whose security outcome is Fail or NotReviewed,
       is never added, whatever the review's decision says.
+    - A module whose project URL the scan found to be missing (404 or 410, e.g. a deleted or private repo) is never
+      added. If the scan couldn't check the URL conclusively, the module is still added but listed under "Needs
+      maintainer attention". This script makes no web requests itself.
     - Any included module with high-risk static scan hits is listed under "Needs maintainer attention" regardless of
       the review's own security outcome, so the non-AI evidence always reaches a human.
     - Free text from the review is flattened to one line, length-capped, and has @mentions and HTML neutralised before
@@ -163,6 +166,7 @@ foreach ($candidate in $candidates) {
     elseif ($existingNames | Where-Object { $comparer.Equals($_, $name) }) { $rejection = 'already in README.md' }
     elseif ($reason = Test-ReadmeDescription $item.description) { $rejection = $reason }
     elseif (-not ($url = Get-ReadmeUrl $candidate.ProjectUrl)) { $rejection = 'project URL is not a plain https URL' }
+    elseif ($scan.UrlStatus -eq 'Missing') { $rejection = "project URL returned $(ConvertTo-SafeText $scan.UrlDetail 60)" }
 
     if (-not $item -or $item.decision -ne 'include' -or $rejection) {
         if ($rejection -and $item -and $item.decision -eq 'include') {
@@ -200,6 +204,10 @@ foreach ($candidate in $candidates) {
 
     $risks = @(Get-HighRiskReasons $scan)
     if ($item.securityOutcome -eq 'Concerns') { $risks = @("review raised concerns: $(ConvertTo-SafeText $item.securityEvidence)") + $risks }
+    if ($scan.UrlStatus -ne 'OK') {
+        $urlDetail = if ($scan.UrlDetail) { ConvertTo-SafeText $scan.UrlDetail 60 } else { 'not checked' }
+        $risks += "project URL could not be verified ($urlDetail)"
+    }
     if ($risks) { $attention.Add("- **$name** - $($risks -join '; ')") }
 }
 

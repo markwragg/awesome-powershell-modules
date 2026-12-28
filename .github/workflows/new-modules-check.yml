@@ -82,7 +82,8 @@ jobs:
               are not in README.md. Fields: Name, ProjectUrl, GalleryUrl, Author, FirstPublished,
               Published, Downloads, Description.
             - analysis.json: non-AI static analysis of each module's published package. Fields:
-              Downloaded, Version, SourcePath, Error, FileCount, ScriptFileCount, Binaries,
+              UrlStatus and UrlDetail (whether ProjectUrl exists: OK, Missing or Unverified; Missing
+              modules are blocked later, so exclude them), Downloaded, Version, SourcePath, Error, FileCount, ScriptFileCount, Binaries,
               ManifestFlags (manifest settings that run code or load binaries on import),
               SecurityFindings (security-relevant PSScriptAnalyzer rule hits), PatternFindings
               (regex hits for download cradles, encoded commands, base64 blobs, AV/AMSI tampering,
