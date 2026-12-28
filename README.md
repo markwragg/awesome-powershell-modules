@@ -237,6 +237,7 @@ Install any module below with `Install-Module <Name>` (PowerShellGet) or `Instal
 - [PSClaudeCode](https://github.com/dfinke/PSClaudeCode#readme) - PowerShell implementation of the Claude Code agent loop, including tools and permissions.
 - [PSOpenAI](https://github.com/mkht/PSOpenAI#readme) - Wraps the OpenAI API for use in PowerShell scripts.
 - [PwshAzureFoundry](https://github.com/omiossec/pwsh-azurefoundry#readme) - Calls, lists, deploys, and locates models on an Azure AI Foundry resource, including streaming responses.
+- [PwshLocalFoundry](https://github.com/omiossec/pwsh-foundry#readme) - Runs and manages AI models locally through Microsoft Foundry Local, including chat, embeddings, and audio transcription.
 
 ## SaaS Integrations
 
